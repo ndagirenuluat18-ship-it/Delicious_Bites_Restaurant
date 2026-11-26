@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | Delicious Bites Restaurant</title>
+  <style>
+:root{--dark:#20251f;--green:#3f6846;--orange:#e88b36;--cream:#fffaf1;--muted:#6e746b;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--cream);color:var(--dark);line-height:1.6}
+header{background:var(--dark);color:white;padding:16px 7%;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.logo{font-size:1.35rem;font-weight:800;letter-spacing:.3px}.logo span{color:var(--orange)}
+nav{display:flex;gap:18px;flex-wrap:wrap}nav a{color:white;text-decoration:none;font-weight:600;font-size:.95rem}nav a:hover,nav a.active{color:#ffb35f}
+.hero{padding:90px 7%;min-height:390px;display:flex;align-items:center;background:linear-gradient(90deg,rgba(20,27,20,.88),rgba(20,27,20,.32)),url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1800&q=85') center/cover;color:white}
+.hero-content{max-width:650px}.eyebrow{color:#ffb35f;text-transform:uppercase;letter-spacing:2px;font-size:.8rem;font-weight:700}
+h1{font-size:clamp(2.4rem,6vw,4.5rem);line-height:1.08;margin:12px 0 18px}h2{font-size:2rem;line-height:1.2;margin:0 0 14px}p{color:var(--muted)}.hero p{color:#f4f0e8;font-size:1.1rem}
+.btn{display:inline-block;background:var(--orange);color:#211d17;text-decoration:none;padding:12px 21px;border-radius:5px;font-weight:800;margin:8px 8px 0 0}.btn.secondary{background:transparent;color:white;border:1px solid white}
+section{padding:65px 7%}.section-intro{max-width:650px;margin-bottom:28px}.section-intro p{margin-top:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px}.card{background:white;border-radius:10px;overflow:hidden;box-shadow:0 5px 20px #25251b12}.card img{width:100%;height:190px;object-fit:cover;display:block}.card-body{padding:20px}.card h3{margin:0 0 8px}.price{color:var(--green);font-weight:800}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}.split img{width:100%;border-radius:12px;max-height:420px;object-fit:cover}
+.highlight{background:#edf1e8}.banner{background:var(--green);color:white;text-align:center}.banner p{color:#e9eee5}
+footer{background:var(--dark);color:#eee;padding:30px 7%;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}footer p{color:#c9cec5;margin:4px 0}
+.page-hero{padding:65px 7%;background:#e9eee4}.page-hero h1{font-size:3rem;margin:0 0 10px;color:var(--dark)}.page-hero p{max-width:700px}
+.menu-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}.menu-item{background:white;padding:18px;border-radius:8px;border-left:4px solid var(--orange)}.menu-item h3{margin:0 0 4px}.menu-item p{margin:0 0 8px}
+form{max-width:650px;background:white;padding:25px;border-radius:10px;box-shadow:0 5px 20px #25251b12}label{display:block;font-weight:700;margin:13px 0 5px}input,textarea,select{width:100%;padding:12px;border:1px solid #d4d8cf;border-radius:5px;font:inherit}textarea{min-height:120px}button{border:0;cursor:pointer;font:inherit}
+@media(max-width:700px){header{align-items:flex-start}nav{gap:12px}.hero{padding:65px 7%;min-height:360px}.split{grid-template-columns:1fr}section{padding:48px 7%}.page-hero h1{font-size:2.4rem}}
+</style>
+  
+</head>
+<body>
+<header>
+  <div class="logo">Delicious <span>Bites</span></div>
+  <nav><a href="index.html" class="">Home</a><a href="about.html" class="">About</a><a href="menu.html" class="">Menu</a><a href="gallery.html" class="">Gallery</a><a href="contact.html" class="active">Contact</a></nav>
+</header>
+
+<main>
+  <div class="page-hero"><div class="eyebrow">We would love to hear from you</div><h1>Contact Us</h1><p>Ask a question, make an enquiry or request a table reservation.</p></div>
+  <section><div class="split"><div><h2>Visit or reach us</h2><p><strong>Address:</strong> Add restaurant location here, Kampala, Uganda</p><p><strong>Phone:</strong> +256 700 000 000 (replace with actual number)</p><p><strong>Email:</strong> info@deliciousbites.example (replace with actual email)</p><p><strong>Opening hours:</strong><br>Monday – Sunday: 9:00 AM – 10:00 PM</p><p>For a reservation, contact the restaurant directly using its confirmed phone number.</p></div>
+    <form onsubmit="event.preventDefault(); alert('Thank you! This sample form is not connected to a server. Please contact the restaurant directly.');">
+      <h2>Send an enquiry</h2>
+      <label for="name">Your name</label><input id="name" name="name" type="text" placeholder="Enter your name" required>
+      <label for="email">Email address</label><input id="email" name="email" type="email" placeholder="Enter your email" required>
+      <label for="subject">Subject</label><select id="subject" name="subject"><option>General enquiry</option><option>Table reservation</option><option>Feedback</option></select>
+      <label for="message">Message</label><textarea id="message" name="message" placeholder="Write your message..." required></textarea>
+      <button class="btn" type="submit">Send Message</button>
+    </form>
+  </div></section>
+</main>
+
+<footer>
+  <div><strong>Delicious Bites Restaurant</strong><p>Fresh food. Great moments.</p></div>
+  <div><p>Open daily: 9:00 AM – 10:00 PM</p><p>© 2026 Delicious Bites. All rights reserved.</p></div>
+</footer>
+</body>
+</html>
